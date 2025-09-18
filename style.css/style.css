@@ -1,0 +1,277 @@
+:root{
+    --primaryColor:#AA1A1A;
+    --secondaryColor:#6c63ff;
+    --textColor:#080101;
+    --btnTextColor:#FFFFFF;
+    --backgroundColor1:#D9D9D9;
+    --blureColor:#796c6c;
+    --footerColor:rgb(70, 65, 65);
+}
+*{
+    padding: 0;
+    margin: 0;
+}
+
+span{
+    color:var(--primaryColor);
+}
+header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 2rem;
+    
+}
+ header .logo{
+    display: flex;
+    align-items: center;
+    font-size:2rem;
+    display: flex;
+   
+    
+    
+}
+header .logo span{
+    color:var(--primaryColor);
+}
+header .navigation-section{
+    display: flex;
+    gap: 5rem;
+
+}
+header .navigation-section .nav-iterms{
+    display: flex;
+    gap: 10rem;
+    justify-content: space-between;
+    gap: 2rem;
+    align-items: center;
+}
+ header .navigation-section .nav-iterms .active{
+    color:var(--primaryColor);
+}
+.navigation-section a{
+    text-decoration: none;
+    color:var(--textColor);
+}
+ 
+header.navigation-section.nav-iterms {
+    gap:2rem; 
+    display: flex;
+    
+    
+}
+header .navigation-section .nav-button {
+    display: flex;
+    gap: 2rem;
+}
+header .navigation-section .nav-button button{ 
+  border: none; 
+  
+  padding: 1rem 2rem;
+  border-radius: 0.9rem;
+} 
+header .navigation-section .nav-button .login{
+    border: 1px solid var(--primaryColor);
+    background: transparent;
+}
+header .navigation-section .nav-button .singup{
+    background-color: var(--primaryColor);
+    color: var(--btnTextColor);
+}
+.herro-section {
+display: flex;
+width: 100%;
+padding: 2rem;
+}
+.herro-section .text {
+    font-size: 30px;
+
+}
+.herro-section .text p{
+    font-size: 15px;
+}
+.herro-section .text span{
+    color:var(--primaryColor);
+}
+.herro-section .image1 img{
+    width: 40rem;
+}
+.herro-section .text .image2 {
+  display: flex;
+}
+.herro-section .text .image2 img{
+    width: 7rem;
+}
+.herro-section .text .image2 .create{
+    font-size: 10px;
+}
+/** feature section**/
+
+
+.features {
+    text-align: center;
+    padding: 2rem;
+    background-color: var(--backgroundColor1);
+}
+.features .our-features{
+    font-size: 20px;
+}
+.features h2{
+    font-size: 2rem;
+    line-height: 1px;
+}
+.features p{
+    font-size: 15px;
+     color: #757070;
+}
+
+.markting-consultant{
+    display: flex;
+    align-items: center;
+    width: 100%;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 2rem;
+    padding:1rem 1rem 1.5;
+
+}
+.markting-consultant .markting-consultant1.active{
+    background: url("../image/microphone-2.png") no-repeat top 0.5rem center,var(--btnTextColor);
+    background-size:4rem ;
+}
+.markting-consultant .markting-consultant1  a{
+align-items: center;
+    justify-content: center;
+    padding: 0 0 1.5rem 0;
+    text-decoration: none;
+    color: var(--primaryColor);
+}
+.markting-consultant .markting-consultant1 {
+    background-color: var(--btnTextColor);
+    flex: 1 1 20rem;
+    border-radius: 1rem;
+    max-width: 100%;
+    align-items: center;
+    justify-content: center;
+    padding: 0 0 1.5rem 0;
+}
+.markting-consultant .markting-consultant1 h3{
+    padding-top: 3rem;
+}
+.markting-consultant .markting-consultant1 p{
+}
+.markting-consultant .markting-consultant1 span{
+    
+   
+}
+/** ramses section**/
+.ramses{
+    display: flex;
+    width: 100%;
+    padding: 2rem;
+    justify-content: space-evenly;
+    align-items: center;
+}
+.ramses .image3 img{
+    width:20rem;
+    padding-top: 3rem;
+   
+}
+.ramses .image3 {
+ padding-left: 9rem;
+ padding-right: 15rem;
+ display: flex;
+ align-items: center;
+ justify-content: center;
+}
+.ramses .ramses-text {
+  width: 30rem;
+  height: 20rem;
+  display: flex;
+  flex-direction: column;
+  justify-content:center;
+  align-items: center;
+}
+.ramses .ramses-text h2 {
+    font-size: 40px;
+}
+.ramses .ramses-text p{
+    font-size: 25px;
+}
+/** booking**/
+.booking{
+    width: 100%;
+    display: flex;
+    padding: 2rem;
+    padding-top: 5rem;
+    background-color: var(--backgroundColor1);
+  
+}
+.booking .ramses-booking{
+   
+   padding-left: 5rem; 
+   padding-right: 3rem;
+}
+.booking .ramses-booking h2{
+    font-size: 49px;
+}
+.booking .ramses-booking p{
+    font-size: 25px;
+    max-width: 60%;
+}
+.booking .image4 img{
+    width: 30rem;
+    padding-right: 2rem;
+    padding-left: 3rem;
+}
+/* enroll now */
+.enroll{
+    text-align: center;
+    padding-top: 6rem;
+    padding-bottom: 5rem;
+}
+footer{
+     padding: 2rem  5rem;
+     background-color: var(--footerColor);
+     border: 1px solid blue;
+     height: 35vh;
+}
+.last-section{
+    text-align: center;
+    position: relative;
+    display: flex;
+    justify-content: space-between;
+    border: 1px solid var(--textColor);
+    color: var(--btnTextColor);
+}
+.last-section .text-icons{
+    width: 20%;
+    
+ }
+ .social-media{
+    display: flex;
+     gap: 2rem;
+    justify-content:space-evenly;
+}
+.social-media ul{
+    list-style: none;
+    display: flex;
+    gap: 3rem;
+    padding: 3rem;
+}
+.social-media ul li img{
+    width: 2rem;
+    height: 2rem;
+    border-radius: 50%;
+    background-color: var(--btnTextColor);
+}
+.last-section .text-icons p{
+    font-size: 15px;
+    color: var(--btnTextColor);
+}
+
+/* @media screen (max-width:768px) { */
+
+
+
+
